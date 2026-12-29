@@ -1,0 +1,335 @@
+/* Tonka Construction — 1996 Remaster
+ * Period-correct industrial charcoal bezel & 1996 multimedia CD chrome.
+ * Zero glassmorphism, zero neon, zero SaaS cards, zero external fonts.
+ */
+
+:root {
+  --tonka-bezel-bg: #18181b;
+  --tonka-bar-bg: #26262a;
+  --tonka-btn-bg: #34343a;
+  --tonka-btn-hover: #42424a;
+  --tonka-bevel-light: #55555f;
+  --tonka-bevel-dark: #0e0e11;
+  --tonka-yellow: #f4c400;
+  --tonka-yellow-dark: #b88e00;
+  --tonka-red: #c91d1d;
+  --tonka-text: #f1efe7;
+  --tonka-text-muted: #b9b6aa;
+  --tonka-font-display: "Trebuchet MS", "Arial Rounded MT Bold", "Helvetica Neue", Arial, sans-serif;
+  --tonka-font-serif: "Times New Roman", Times, Georgia, serif;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  margin: 0;
+  padding: 0;
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+  background-color: var(--tonka-bezel-bg);
+  color: var(--tonka-text);
+  font-family: var(--tonka-font-display);
+  user-select: none;
+  -webkit-user-select: none;
+}
+
+#game {
+  width: 100vw;
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+  background-color: var(--tonka-bezel-bg);
+}
+
+/* Thin period-correct top shell bar */
+.tonka-shell-bar {
+  flex: 0 0 auto;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  min-height: 38px;
+  padding: 4px 10px;
+  background-color: var(--tonka-bar-bg);
+  border-top: 1px solid var(--tonka-bevel-light);
+  border-bottom: 2px solid var(--tonka-bevel-dark);
+  font-size: 12px;
+  line-height: 1.2;
+}
+
+.tonka-shell-group {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+/* 1996 Tonka mini plate */
+.tonka-brand-plate {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  padding: 3px 8px;
+  background-color: var(--tonka-red);
+  border: 2px solid var(--tonka-yellow);
+  color: #ffffff;
+  font-weight: 900;
+  font-size: 12px;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+}
+
+.tonka-brand-sub {
+  color: var(--tonka-yellow);
+  font-size: 10px;
+  font-weight: 800;
+  letter-spacing: 0.08em;
+}
+
+/* Period-correct beveled buttons */
+.tonka-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 4px 9px;
+  background-color: var(--tonka-btn-bg);
+  color: var(--tonka-text);
+  font-family: var(--tonka-font-display);
+  font-size: 12px;
+  font-weight: 700;
+  border-top: 2px solid var(--tonka-bevel-light);
+  border-left: 2px solid var(--tonka-bevel-light);
+  border-right: 2px solid var(--tonka-bevel-dark);
+  border-bottom: 2px solid var(--tonka-bevel-dark);
+  cursor: pointer;
+}
+
+.tonka-btn:hover {
+  background-color: var(--tonka-btn-hover);
+}
+
+.tonka-btn:active {
+  border-top: 2px solid var(--tonka-bevel-dark);
+  border-left: 2px solid var(--tonka-bevel-dark);
+  border-right: 2px solid var(--tonka-bevel-light);
+  border-bottom: 2px solid var(--tonka-bevel-light);
+}
+
+.tonka-btn:focus-visible {
+  outline: 2px solid var(--tonka-yellow);
+  outline-offset: 1px;
+}
+
+.tonka-btn-active {
+  background-color: #463a14;
+  color: var(--tonka-yellow);
+}
+
+/* Active Player Card badge */
+.tonka-player-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 4px 10px;
+  background-color: #f4c400;
+  color: #161616;
+  font-family: var(--tonka-font-display);
+  font-size: 12px;
+  font-weight: 800;
+  border-top: 2px solid #ffe77a;
+  border-left: 2px solid #ffe77a;
+  border-right: 2px solid #8a6d00;
+  border-bottom: 2px solid #8a6d00;
+  cursor: pointer;
+}
+
+.tonka-player-badge:hover {
+  background-color: #ffd324;
+}
+
+.tonka-player-stamps {
+  padding: 1px 6px;
+  background-color: #1c1c1e;
+  color: #f4c400;
+  font-size: 11px;
+  font-weight: 800;
+}
+
+/* Letterboxed 640x480 stage */
+.tonka-stage-wrap {
+  flex: 1 1 auto;
+  min-height: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 8px;
+  background-color: #101012;
+}
+
+.tonka-canvas-bezel {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  max-width: 100%;
+  max-height: 100%;
+  aspect-ratio: 4 / 3;
+  height: 100%;
+  background-color: #0b0b0d;
+  border-top: 2px solid var(--tonka-bevel-dark);
+  border-left: 2px solid var(--tonka-bevel-dark);
+  border-right: 2px solid var(--tonka-bevel-light);
+  border-bottom: 2px solid var(--tonka-bevel-light);
+}
+
+@media (max-aspect-ratio: 4/3) {
+  .tonka-canvas-bezel {
+    width: 100%;
+    height: auto;
+  }
+}
+
+.tonka-canvas {
+  display: block;
+  width: 100%;
+  height: 100%;
+  background-color: #000000;
+  touch-action: none;
+}
+
+.tonka-canvas[data-pixel-mode="classic"] {
+  image-rendering: pixelated;
+  image-rendering: crisp-edges;
+}
+
+.tonka-canvas[data-pixel-mode="remaster"] {
+  image-rendering: auto;
+}
+
+/* About & Credits modal — 1996 beveled dialog */
+.tonka-modal-backdrop {
+  position: fixed;
+  inset: 0;
+  z-index: 100;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 16px;
+  background-color: rgba(10, 10, 12, 0.82);
+}
+
+.tonka-modal-backdrop[hidden] {
+  display: none;
+}
+
+.tonka-modal-dialog {
+  width: 100%;
+  max-width: 520px;
+  background-color: var(--tonka-bar-bg);
+  color: var(--tonka-text);
+  border-top: 2px solid var(--tonka-bevel-light);
+  border-left: 2px solid var(--tonka-bevel-light);
+  border-right: 2px solid var(--tonka-bevel-dark);
+  border-bottom: 2px solid var(--tonka-bevel-dark);
+}
+
+.tonka-modal-titlebar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 6px 10px;
+  background-color: var(--tonka-red);
+  border-bottom: 2px solid var(--tonka-yellow);
+  color: #ffffff;
+  font-weight: 900;
+  font-size: 13px;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+}
+
+.tonka-modal-body {
+  padding: 16px 18px;
+  font-size: 13px;
+  line-height: 1.5;
+}
+
+.tonka-modal-heading {
+  margin: 0 0 6px;
+  font-family: var(--tonka-font-serif);
+  font-size: 20px;
+  font-weight: 700;
+  color: var(--tonka-yellow);
+}
+
+.tonka-modal-copy {
+  margin: 0 0 10px;
+  color: var(--tonka-text);
+}
+
+.tonka-modal-credits {
+  margin: 12px 0;
+  padding: 10px 12px;
+  background-color: #1c1c20;
+  border: 1px solid #3f3f46;
+  font-family: var(--tonka-font-serif);
+  font-size: 13px;
+  color: var(--tonka-text-muted);
+}
+
+.tonka-modal-credits p {
+  margin: 0 0 6px;
+}
+
+.tonka-modal-credits p:last-child {
+  margin-bottom: 0;
+}
+
+.tonka-save-section {
+  margin-top: 14px;
+  padding-top: 12px;
+  border-top: 1px solid #3f3f46;
+}
+
+.tonka-save-title {
+  margin: 0 0 8px;
+  font-size: 12px;
+  font-weight: 800;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  color: var(--tonka-yellow);
+}
+
+.tonka-save-actions {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+.tonka-save-status {
+  margin: 8px 0 0;
+  min-height: 18px;
+  font-size: 12px;
+  color: var(--tonka-yellow);
+}
+
+.tonka-modal-footer {
+  display: flex;
+  justify-content: flex-end;
+  padding: 0 18px 14px;
+}
+
+.tonka-sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+}
