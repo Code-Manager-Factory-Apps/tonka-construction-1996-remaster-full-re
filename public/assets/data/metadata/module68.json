@@ -1,0 +1,39 @@
+{
+  "module": "module68",
+  "entry_count": 5,
+  "background": {
+    "width": 640,
+    "height": 480,
+    "original_path": "J:\\SUBMIT\\TONKA\\CERTIF\\master.pcx",
+    "file": "background.png"
+  },
+  "overlays": [
+    {
+      "index": 0,
+      "frame": 0,
+      "width": 48,
+      "height": 80,
+      "type": 0,
+      "flag": 0,
+      "file": "overlay_000.png"
+    },
+    {
+      "index": 1,
+      "frame": 0,
+      "width": 92,
+      "height": 60,
+      "type": 0,
+      "flag": 0,
+      "file": "overlay_001.png"
+    },
+    {
+      "index": 4,
+      "frame": 0,
+      "width": 108,
+      "height": 114,
+      "type": 0,
+      "flag": 0,
+      "file": "overlay_004.png"
+    }
+  ]
+}
