@@ -58,7 +58,7 @@ export class VehicleDriveScene implements Scene {
     this.hoverId = null;
 
     if (ctx.audio) {
-      void ctx.audio.playAmbient(this.moduleId);
+      void ctx.audio.setModuleAmbient(this.moduleId);
     }
     this.playSfx(ctx, 'driveOn');
     this.preloadAll(ctx);
@@ -390,7 +390,7 @@ export class VehicleDriveScene implements Scene {
     if (ctx.playSound) {
       ctx.playSound(cue);
     } else if (ctx.audio) {
-      void ctx.audio.playCue(cue);
+      void ctx.audio.playSfx(cue);
     }
   }
 }

@@ -109,7 +109,7 @@ export class GarageBayScene implements Scene {
     }
 
     if (ctx.audio) {
-      void ctx.audio.playAmbient(this.moduleId);
+      void ctx.audio.setModuleAmbient(this.moduleId);
     }
 
     // Preload background and key bay overlays
@@ -548,7 +548,7 @@ export class GarageBayScene implements Scene {
     if (ctx.playSound) {
       ctx.playSound(cue);
     } else if (ctx.audio) {
-      void ctx.audio.playCue(cue);
+      void ctx.audio.playSfx(cue);
     }
   }
 }

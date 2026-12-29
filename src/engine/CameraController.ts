@@ -12,7 +12,7 @@ export class CameraController {
     this.contour = raw.map(v => typeof v === 'number' ? v : Array.isArray(v) ? Number(v[1] ?? 0) : Number(v.y ?? 0));
   }
   setPath(data?: PathData | Point[]): void {
-    const pts: Point[] = Array.isArray(data) ? data : (data?.segments ?? []).flat();
+    const pts = Array.isArray(data) ? data : (data?.segments ?? []).flat();
     this.waypoints = pts.map(p => Array.isArray(p) ? { x: Number(p[0]), y: Number(p[1]) } : { x: Number(p.x), y: Number(p.y) }).filter(p => Number.isFinite(p.x) && Number.isFinite(p.y)); this.segment = 0; this.progress = 0;
   }
   moveTo(x: number): void { this.targetX = Math.max(0, Math.min(this.maxX, x)); }
