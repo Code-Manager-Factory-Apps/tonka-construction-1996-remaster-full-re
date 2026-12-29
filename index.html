@@ -1,13 +1,52 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="en">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <meta name="theme-color" content="#101010" />
-    <title>Tonka Construction — 1996 Remaster</title>
-  </head>
-  <body>
-    <main id="game" aria-label="Tonka Construction 1996 Remaster"></main>
-    <script type="module" src="/src/main.ts"></script>
-  </body>
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+  <title>Tonka Construction — 1996 Remaster</title>
+  <link rel="icon" href="data:," />
+  <link rel="stylesheet" href="/styles.css" />
+</head>
+<body>
+  <div id="shell">
+    <header id="topbar">
+      <div class="brand">
+        <span class="tonka-badge">Tonka</span>
+        <span class="brand-sub">CONSTRUCTION 1996</span>
+      </div>
+      <div id="player-pill" class="pill">No Time Card</div>
+      <div class="controls">
+        <button id="btn-card" type="button" title="Time Card">Time Card</button>
+        <button id="btn-sound" type="button" title="Toggle Sound">Sound: ON</button>
+        <button id="btn-classic" type="button" title="Toggle Classic 1996 Pixels">HD Remaster</button>
+        <button id="btn-full" type="button" title="Fullscreen">Fullscreen</button>
+        <button id="btn-about" type="button" title="About & Credits">About</button>
+      </div>
+    </header>
+
+    <main id="stage-wrap">
+      <div id="stage">
+        <canvas id="game" width="640" height="480" aria-label="Tonka Construction 1996"></canvas>
+        <input id="name" type="text" maxlength="16" autocomplete="off" spellcheck="false" hidden aria-label="Builder Name" />
+      </div>
+      <div id="rotate-hint">Best played in landscape orientation</div>
+    </main>
+  </div>
+
+  <dialog id="about-dialog">
+    <h2>Tonka Construction — 1996 Remaster</h2>
+    <p>
+      Unofficial fan preservation build reconstructing the 1996 CD-ROM game in the browser.
+    </p>
+    <p>
+      Original art, sprites, and audio &copy; 1996 Hasbro / Media Station.
+      Assets extracted from the 1996 CD using public preservation tools by Quackster/TonkaReconstruction.
+    </p>
+    <form method="dialog">
+      <button type="submit">Back to Game</button>
+    </form>
+  </dialog>
+
+  <script type="module" src="/app.js"></script>
+</body>
 </html>
