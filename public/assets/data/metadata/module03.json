@@ -1,0 +1,3549 @@
+{
+  "module": "module03",
+  "entry_count": 280,
+  "background": {
+    "width": 1908,
+    "height": 480,
+    "original_path": "J:\\SUBMIT\\TONKA\\DESERT\\BG\\106_01.PCX",
+    "file": "background.png"
+  },
+  "overlays": [
+    {
+      "index": 0,
+      "frame": 0,
+      "width": 204,
+      "height": 160,
+      "type": 1,
+      "flag": 0,
+      "file": "overlay_000_frame000.png"
+    },
+    {
+      "index": 0,
+      "frame": 1,
+      "width": 204,
+      "height": 160,
+      "type": 1,
+      "flag": 0,
+      "file": "overlay_000_frame001.png"
+    },
+    {
+      "index": 0,
+      "frame": 2,
+      "width": 204,
+      "height": 160,
+      "type": 1,
+      "flag": 0,
+      "file": "overlay_000_frame002.png"
+    },
+    {
+      "index": 0,
+      "frame": 3,
+      "width": 204,
+      "height": 160,
+      "type": 1,
+      "flag": 0,
+      "file": "overlay_000_frame003.png"
+    },
+    {
+      "index": 0,
+      "frame": 4,
+      "width": 204,
+      "height": 160,
+      "type": 1,
+      "flag": 0,
+      "file": "overlay_000_frame004.png"
+    },
+    {
+      "index": 0,
+      "frame": 5,
+      "width": 204,
+      "height": 160,
+      "type": 1,
+      "flag": 0,
+      "file": "overlay_000_frame005.png"
+    },
+    {
+      "index": 0,
+      "frame": 6,
+      "width": 204,
+      "height": 160,
+      "type": 1,
+      "flag": 0,
+      "file": "overlay_000_frame006.png"
+    },
+    {
+      "index": 0,
+      "frame": 7,
+      "width": 204,
+      "height": 160,
+      "type": 1,
+      "flag": 0,
+      "file": "overlay_000_frame007.png"
+    },
+    {
+      "index": 0,
+      "frame": 8,
+      "width": 204,
+      "height": 160,
+      "type": 1,
+      "flag": 0,
+      "file": "overlay_000_frame008.png"
+    },
+    {
+      "index": 0,
+      "frame": 9,
+      "width": 204,
+      "height": 160,
+      "type": 1,
+      "flag": 0,
+      "file": "overlay_000_frame009.png"
+    },
+    {
+      "index": 0,
+      "frame": 10,
+      "width": 204,
+      "height": 160,
+      "type": 1,
+      "flag": 0,
+      "file": "overlay_000_frame010.png"
+    },
+    {
+      "index": 0,
+      "frame": 11,
+      "width": 204,
+      "height": 160,
+      "type": 1,
+      "flag": 0,
+      "file": "overlay_000_frame011.png"
+    },
+    {
+      "index": 0,
+      "frame": 12,
+      "width": 204,
+      "height": 160,
+      "type": 1,
+      "flag": 0,
+      "file": "overlay_000_frame012.png"
+    },
+    {
+      "index": 0,
+      "frame": 13,
+      "width": 204,
+      "height": 160,
+      "type": 1,
+      "flag": 0,
+      "file": "overlay_000_frame013.png"
+    },
+    {
+      "index": 0,
+      "frame": 14,
+      "width": 204,
+      "height": 160,
+      "type": 1,
+      "flag": 0,
+      "file": "overlay_000_frame014.png"
+    },
+    {
+      "index": 0,
+      "frame": 15,
+      "width": 204,
+      "height": 160,
+      "type": 1,
+      "flag": 0,
+      "file": "overlay_000_frame015.png"
+    },
+    {
+      "index": 0,
+      "frame": 16,
+      "width": 204,
+      "height": 160,
+      "type": 1,
+      "flag": 0,
+      "file": "overlay_000_frame016.png"
+    },
+    {
+      "index": 0,
+      "frame": 17,
+      "width": 204,
+      "height": 160,
+      "type": 1,
+      "flag": 0,
+      "file": "overlay_000_frame017.png"
+    },
+    {
+      "index": 0,
+      "frame": 18,
+      "width": 204,
+      "height": 160,
+      "type": 1,
+      "flag": 0,
+      "file": "overlay_000_frame018.png"
+    },
+    {
+      "index": 0,
+      "frame": 19,
+      "width": 204,
+      "height": 160,
+      "type": 1,
+      "flag": 0,
+      "file": "overlay_000_frame019.png"
+    },
+    {
+      "index": 0,
+      "frame": 20,
+      "width": 204,
+      "height": 160,
+      "type": 1,
+      "flag": 0,
+      "file": "overlay_000_frame020.png"
+    },
+    {
+      "index": 0,
+      "frame": 21,
+      "width": 204,
+      "height": 160,
+      "type": 1,
+      "flag": 0,
+      "file": "overlay_000_frame021.png"
+    },
+    {
+      "index": 0,
+      "frame": 22,
+      "width": 204,
+      "height": 160,
+      "type": 1,
+      "flag": 0,
+      "file": "overlay_000_frame022.png"
+    },
+    {
+      "index": 0,
+      "frame": 23,
+      "width": 204,
+      "height": 160,
+      "type": 1,
+      "flag": 0,
+      "file": "overlay_000_frame023.png"
+    },
+    {
+      "index": 0,
+      "frame": 24,
+      "width": 204,
+      "height": 160,
+      "type": 1,
+      "flag": 0,
+      "file": "overlay_000_frame024.png"
+    },
+    {
+      "index": 0,
+      "frame": 25,
+      "width": 204,
+      "height": 160,
+      "type": 1,
+      "flag": 0,
+      "file": "overlay_000_frame025.png"
+    },
+    {
+      "index": 0,
+      "frame": 26,
+      "width": 204,
+      "height": 160,
+      "type": 1,
+      "flag": 0,
+      "file": "overlay_000_frame026.png"
+    },
+    {
+      "index": 0,
+      "frame": 27,
+      "width": 204,
+      "height": 160,
+      "type": 1,
+      "flag": 0,
+      "file": "overlay_000_frame027.png"
+    },
+    {
+      "index": 0,
+      "frame": 28,
+      "width": 204,
+      "height": 160,
+      "type": 1,
+      "flag": 0,
+      "file": "overlay_000_frame028.png"
+    },
+    {
+      "index": 0,
+      "frame": 29,
+      "width": 204,
+      "height": 160,
+      "type": 1,
+      "flag": 0,
+      "file": "overlay_000_frame029.png"
+    },
+    {
+      "index": 0,
+      "frame": 30,
+      "width": 204,
+      "height": 160,
+      "type": 1,
+      "flag": 0,
+      "file": "overlay_000_frame030.png"
+    },
+    {
+      "index": 0,
+      "frame": 31,
+      "width": 204,
+      "height": 160,
+      "type": 1,
+      "flag": 0,
+      "file": "overlay_000_frame031.png"
+    },
+    {
+      "index": 0,
+      "frame": 32,
+      "width": 204,
+      "height": 160,
+      "type": 1,
+      "flag": 0,
+      "file": "overlay_000_frame032.png"
+    },
+    {
+      "index": 0,
+      "frame": 33,
+      "width": 204,
+      "height": 160,
+      "type": 1,
+      "flag": 0,
+      "file": "overlay_000_frame033.png"
+    },
+    {
+      "index": 0,
+      "frame": 34,
+      "width": 204,
+      "height": 160,
+      "type": 1,
+      "flag": 0,
+      "file": "overlay_000_frame034.png"
+    },
+    {
+      "index": 0,
+      "frame": 35,
+      "width": 204,
+      "height": 160,
+      "type": 1,
+      "flag": 0,
+      "file": "overlay_000_frame035.png"
+    },
+    {
+      "index": 0,
+      "frame": 36,
+      "width": 204,
+      "height": 160,
+      "type": 1,
+      "flag": 0,
+      "file": "overlay_000_frame036.png"
+    },
+    {
+      "index": 0,
+      "frame": 37,
+      "width": 204,
+      "height": 160,
+      "type": 1,
+      "flag": 0,
+      "file": "overlay_000_frame037.png"
+    },
+    {
+      "index": 0,
+      "frame": 38,
+      "width": 204,
+      "height": 160,
+      "type": 1,
+      "flag": 0,
+      "file": "overlay_000_frame038.png"
+    },
+    {
+      "index": 0,
+      "frame": 39,
+      "width": 204,
+      "height": 160,
+      "type": 1,
+      "flag": 0,
+      "file": "overlay_000_frame039.png"
+    },
+    {
+      "index": 0,
+      "frame": 40,
+      "width": 204,
+      "height": 160,
+      "type": 1,
+      "flag": 0,
+      "file": "overlay_000_frame040.png"
+    },
+    {
+      "index": 0,
+      "frame": 41,
+      "width": 204,
+      "height": 160,
+      "type": 1,
+      "flag": 0,
+      "file": "overlay_000_frame041.png"
+    },
+    {
+      "index": 0,
+      "frame": 42,
+      "width": 204,
+      "height": 160,
+      "type": 1,
+      "flag": 0,
+      "file": "overlay_000_frame042.png"
+    },
+    {
+      "index": 0,
+      "frame": 43,
+      "width": 204,
+      "height": 160,
+      "type": 1,
+      "flag": 0,
+      "file": "overlay_000_frame043.png"
+    },
+    {
+      "index": 0,
+      "frame": 44,
+      "width": 204,
+      "height": 160,
+      "type": 1,
+      "flag": 0,
+      "file": "overlay_000_frame044.png"
+    },
+    {
+      "index": 0,
+      "frame": 45,
+      "width": 204,
+      "height": 160,
+      "type": 1,
+      "flag": 0,
+      "file": "overlay_000_frame045.png"
+    },
+    {
+      "index": 0,
+      "frame": 46,
+      "width": 204,
+      "height": 160,
+      "type": 1,
+      "flag": 0,
+      "file": "overlay_000_frame046.png"
+    },
+    {
+      "index": 0,
+      "frame": 47,
+      "width": 204,
+      "height": 160,
+      "type": 1,
+      "flag": 0,
+      "file": "overlay_000_frame047.png"
+    },
+    {
+      "index": 0,
+      "frame": 48,
+      "width": 204,
+      "height": 160,
+      "type": 1,
+      "flag": 0,
+      "file": "overlay_000_frame048.png"
+    },
+    {
+      "index": 0,
+      "frame": 49,
+      "width": 204,
+      "height": 160,
+      "type": 1,
+      "flag": 0,
+      "file": "overlay_000_frame049.png"
+    },
+    {
+      "index": 0,
+      "frame": 50,
+      "width": 204,
+      "height": 160,
+      "type": 1,
+      "flag": 0,
+      "file": "overlay_000_frame050.png"
+    },
+    {
+      "index": 0,
+      "frame": 51,
+      "width": 204,
+      "height": 160,
+      "type": 1,
+      "flag": 0,
+      "file": "overlay_000_frame051.png"
+    },
+    {
+      "index": 0,
+      "frame": 52,
+      "width": 204,
+      "height": 160,
+      "type": 1,
+      "flag": 0,
+      "file": "overlay_000_frame052.png"
+    },
+    {
+      "index": 0,
+      "frame": 53,
+      "width": 204,
+      "height": 160,
+      "type": 1,
+      "flag": 0,
+      "file": "overlay_000_frame053.png"
+    },
+    {
+      "index": 0,
+      "frame": 54,
+      "width": 204,
+      "height": 160,
+      "type": 1,
+      "flag": 0,
+      "file": "overlay_000_frame054.png"
+    },
+    {
+      "index": 0,
+      "frame": 55,
+      "width": 204,
+      "height": 160,
+      "type": 1,
+      "flag": 0,
+      "file": "overlay_000_frame055.png"
+    },
+    {
+      "index": 0,
+      "frame": 56,
+      "width": 204,
+      "height": 160,
+      "type": 1,
+      "flag": 0,
+      "file": "overlay_000_frame056.png"
+    },
+    {
+      "index": 0,
+      "frame": 57,
+      "width": 204,
+      "height": 160,
+      "type": 1,
+      "flag": 0,
+      "file": "overlay_000_frame057.png"
+    },
+    {
+      "index": 0,
+      "frame": 58,
+      "width": 204,
+      "height": 160,
+      "type": 1,
+      "flag": 0,
+      "file": "overlay_000_frame058.png"
+    },
+    {
+      "index": 0,
+      "frame": 59,
+      "width": 204,
+      "height": 160,
+      "type": 1,
+      "flag": 0,
+      "file": "overlay_000_frame059.png"
+    },
+    {
+      "index": 0,
+      "frame": 60,
+      "width": 204,
+      "height": 160,
+      "type": 1,
+      "flag": 0,
+      "file": "overlay_000_frame060.png"
+    },
+    {
+      "index": 0,
+      "frame": 61,
+      "width": 204,
+      "height": 160,
+      "type": 1,
+      "flag": 0,
+      "file": "overlay_000_frame061.png"
+    },
+    {
+      "index": 0,
+      "frame": 62,
+      "width": 204,
+      "height": 160,
+      "type": 1,
+      "flag": 0,
+      "file": "overlay_000_frame062.png"
+    },
+    {
+      "index": 0,
+      "frame": 63,
+      "width": 204,
+      "height": 160,
+      "type": 1,
+      "flag": 0,
+      "file": "overlay_000_frame063.png"
+    },
+    {
+      "index": 0,
+      "frame": 64,
+      "width": 204,
+      "height": 160,
+      "type": 1,
+      "flag": 0,
+      "file": "overlay_000_frame064.png"
+    },
+    {
+      "index": 0,
+      "frame": 65,
+      "width": 204,
+      "height": 160,
+      "type": 1,
+      "flag": 0,
+      "file": "overlay_000_frame065.png"
+    },
+    {
+      "index": 0,
+      "frame": 66,
+      "width": 204,
+      "height": 160,
+      "type": 1,
+      "flag": 0,
+      "file": "overlay_000_frame066.png"
+    },
+    {
+      "index": 0,
+      "frame": 67,
+      "width": 204,
+      "height": 160,
+      "type": 1,
+      "flag": 0,
+      "file": "overlay_000_frame067.png"
+    },
+    {
+      "index": 0,
+      "frame": 68,
+      "width": 204,
+      "height": 160,
+      "type": 1,
+      "flag": 0,
+      "file": "overlay_000_frame068.png"
+    },
+    {
+      "index": 0,
+      "frame": 69,
+      "width": 204,
+      "height": 160,
+      "type": 1,
+      "flag": 0,
+      "file": "overlay_000_frame069.png"
+    },
+    {
+      "index": 0,
+      "frame": 70,
+      "width": 204,
+      "height": 160,
+      "type": 1,
+      "flag": 0,
+      "file": "overlay_000_frame070.png"
+    },
+    {
+      "index": 0,
+      "frame": 71,
+      "width": 204,
+      "height": 160,
+      "type": 1,
+      "flag": 0,
+      "file": "overlay_000_frame071.png"
+    },
+    {
+      "index": 0,
+      "frame": 72,
+      "width": 204,
+      "height": 160,
+      "type": 1,
+      "flag": 0,
+      "file": "overlay_000_frame072.png"
+    },
+    {
+      "index": 0,
+      "frame": 73,
+      "width": 204,
+      "height": 160,
+      "type": 1,
+      "flag": 0,
+      "file": "overlay_000_frame073.png"
+    },
+    {
+      "index": 0,
+      "frame": 74,
+      "width": 204,
+      "height": 160,
+      "type": 1,
+      "flag": 0,
+      "file": "overlay_000_frame074.png"
+    },
+    {
+      "index": 0,
+      "frame": 75,
+      "width": 204,
+      "height": 160,
+      "type": 1,
+      "flag": 0,
+      "file": "overlay_000_frame075.png"
+    },
+    {
+      "index": 0,
+      "frame": 76,
+      "width": 204,
+      "height": 160,
+      "type": 1,
+      "flag": 0,
+      "file": "overlay_000_frame076.png"
+    },
+    {
+      "index": 0,
+      "frame": 77,
+      "width": 204,
+      "height": 160,
+      "type": 1,
+      "flag": 0,
+      "file": "overlay_000_frame077.png"
+    },
+    {
+      "index": 0,
+      "frame": 78,
+      "width": 204,
+      "height": 160,
+      "type": 1,
+      "flag": 0,
+      "file": "overlay_000_frame078.png"
+    },
+    {
+      "index": 0,
+      "frame": 79,
+      "width": 204,
+      "height": 160,
+      "type": 1,
+      "flag": 0,
+      "file": "overlay_000_frame079.png"
+    },
+    {
+      "index": 0,
+      "frame": 80,
+      "width": 204,
+      "height": 160,
+      "type": 1,
+      "flag": 0,
+      "file": "overlay_000_frame080.png"
+    },
+    {
+      "index": 0,
+      "frame": 81,
+      "width": 204,
+      "height": 160,
+      "type": 1,
+      "flag": 0,
+      "file": "overlay_000_frame081.png"
+    },
+    {
+      "index": 0,
+      "frame": 82,
+      "width": 204,
+      "height": 160,
+      "type": 1,
+      "flag": 0,
+      "file": "overlay_000_frame082.png"
+    },
+    {
+      "index": 0,
+      "frame": 83,
+      "width": 204,
+      "height": 160,
+      "type": 1,
+      "flag": 0,
+      "file": "overlay_000_frame083.png"
+    },
+    {
+      "index": 0,
+      "frame": 84,
+      "width": 204,
+      "height": 160,
+      "type": 1,
+      "flag": 0,
+      "file": "overlay_000_frame084.png"
+    },
+    {
+      "index": 0,
+      "frame": 85,
+      "width": 204,
+      "height": 160,
+      "type": 1,
+      "flag": 0,
+      "file": "overlay_000_frame085.png"
+    },
+    {
+      "index": 0,
+      "frame": 86,
+      "width": 204,
+      "height": 160,
+      "type": 1,
+      "flag": 0,
+      "file": "overlay_000_frame086.png"
+    },
+    {
+      "index": 0,
+      "frame": 87,
+      "width": 204,
+      "height": 160,
+      "type": 1,
+      "flag": 0,
+      "file": "overlay_000_frame087.png"
+    },
+    {
+      "index": 0,
+      "frame": 88,
+      "width": 204,
+      "height": 160,
+      "type": 1,
+      "flag": 0,
+      "file": "overlay_000_frame088.png"
+    },
+    {
+      "index": 0,
+      "frame": 89,
+      "width": 204,
+      "height": 160,
+      "type": 1,
+      "flag": 0,
+      "file": "overlay_000_frame089.png"
+    },
+    {
+      "index": 0,
+      "frame": 90,
+      "width": 204,
+      "height": 160,
+      "type": 1,
+      "flag": 0,
+      "file": "overlay_000_frame090.png"
+    },
+    {
+      "index": 0,
+      "frame": 91,
+      "width": 204,
+      "height": 160,
+      "type": 1,
+      "flag": 0,
+      "file": "overlay_000_frame091.png"
+    },
+    {
+      "index": 0,
+      "frame": 92,
+      "width": 204,
+      "height": 160,
+      "type": 1,
+      "flag": 0,
+      "file": "overlay_000_frame092.png"
+    },
+    {
+      "index": 0,
+      "frame": 93,
+      "width": 204,
+      "height": 160,
+      "type": 1,
+      "flag": 0,
+      "file": "overlay_000_frame093.png"
+    },
+    {
+      "index": 0,
+      "frame": 94,
+      "width": 204,
+      "height": 160,
+      "type": 1,
+      "flag": 0,
+      "file": "overlay_000_frame094.png"
+    },
+    {
+      "index": 0,
+      "frame": 95,
+      "width": 204,
+      "height": 160,
+      "type": 1,
+      "flag": 0,
+      "file": "overlay_000_frame095.png"
+    },
+    {
+      "index": 1,
+      "frame": 0,
+      "width": 88,
+      "height": 43,
+      "type": 1,
+      "flag": 0,
+      "file": "overlay_001.png"
+    },
+    {
+      "index": 2,
+      "frame": 0,
+      "width": 140,
+      "height": 110,
+      "type": 1,
+      "flag": 0,
+      "file": "overlay_002_frame000.png"
+    },
+    {
+      "index": 2,
+      "frame": 1,
+      "width": 140,
+      "height": 110,
+      "type": 1,
+      "flag": 0,
+      "file": "overlay_002_frame001.png"
+    },
+    {
+      "index": 2,
+      "frame": 2,
+      "width": 140,
+      "height": 110,
+      "type": 1,
+      "flag": 0,
+      "file": "overlay_002_frame002.png"
+    },
+    {
+      "index": 2,
+      "frame": 3,
+      "width": 140,
+      "height": 110,
+      "type": 1,
+      "flag": 0,
+      "file": "overlay_002_frame003.png"
+    },
+    {
+      "index": 2,
+      "frame": 4,
+      "width": 140,
+      "height": 110,
+      "type": 1,
+      "flag": 0,
+      "file": "overlay_002_frame004.png"
+    },
+    {
+      "index": 2,
+      "frame": 5,
+      "width": 140,
+      "height": 110,
+      "type": 1,
+      "flag": 0,
+      "file": "overlay_002_frame005.png"
+    },
+    {
+      "index": 2,
+      "frame": 6,
+      "width": 140,
+      "height": 110,
+      "type": 1,
+      "flag": 0,
+      "file": "overlay_002_frame006.png"
+    },
+    {
+      "index": 2,
+      "frame": 7,
+      "width": 140,
+      "height": 110,
+      "type": 1,
+      "flag": 0,
+      "file": "overlay_002_frame007.png"
+    },
+    {
+      "index": 2,
+      "frame": 8,
+      "width": 140,
+      "height": 110,
+      "type": 1,
+      "flag": 0,
+      "file": "overlay_002_frame008.png"
+    },
+    {
+      "index": 2,
+      "frame": 9,
+      "width": 140,
+      "height": 110,
+      "type": 1,
+      "flag": 0,
+      "file": "overlay_002_frame009.png"
+    },
+    {
+      "index": 2,
+      "frame": 10,
+      "width": 140,
+      "height": 110,
+      "type": 1,
+      "flag": 0,
+      "file": "overlay_002_frame010.png"
+    },
+    {
+      "index": 2,
+      "frame": 11,
+      "width": 140,
+      "height": 110,
+      "type": 1,
+      "flag": 0,
+      "file": "overlay_002_frame011.png"
+    },
+    {
+      "index": 3,
+      "frame": 0,
+      "width": 92,
+      "height": 44,
+      "type": 1,
+      "flag": 0,
+      "file": "overlay_003.png"
+    },
+    {
+      "index": 4,
+      "frame": 0,
+      "width": 136,
+      "height": 88,
+      "type": 1,
+      "flag": 0,
+      "file": "overlay_004_frame000.png"
+    },
+    {
+      "index": 4,
+      "frame": 1,
+      "width": 136,
+      "height": 88,
+      "type": 1,
+      "flag": 0,
+      "file": "overlay_004_frame001.png"
+    },
+    {
+      "index": 4,
+      "frame": 2,
+      "width": 136,
+      "height": 88,
+      "type": 1,
+      "flag": 0,
+      "file": "overlay_004_frame002.png"
+    },
+    {
+      "index": 4,
+      "frame": 3,
+      "width": 136,
+      "height": 88,
+      "type": 1,
+      "flag": 0,
+      "file": "overlay_004_frame003.png"
+    },
+    {
+      "index": 4,
+      "frame": 4,
+      "width": 136,
+      "height": 88,
+      "type": 1,
+      "flag": 0,
+      "file": "overlay_004_frame004.png"
+    },
+    {
+      "index": 4,
+      "frame": 5,
+      "width": 136,
+      "height": 88,
+      "type": 1,
+      "flag": 0,
+      "file": "overlay_004_frame005.png"
+    },
+    {
+      "index": 4,
+      "frame": 6,
+      "width": 136,
+      "height": 88,
+      "type": 1,
+      "flag": 0,
+      "file": "overlay_004_frame006.png"
+    },
+    {
+      "index": 4,
+      "frame": 7,
+      "width": 136,
+      "height": 88,
+      "type": 1,
+      "flag": 0,
+      "file": "overlay_004_frame007.png"
+    },
+    {
+      "index": 4,
+      "frame": 8,
+      "width": 136,
+      "height": 88,
+      "type": 1,
+      "flag": 0,
+      "file": "overlay_004_frame008.png"
+    },
+    {
+      "index": 4,
+      "frame": 9,
+      "width": 136,
+      "height": 88,
+      "type": 1,
+      "flag": 0,
+      "file": "overlay_004_frame009.png"
+    },
+    {
+      "index": 4,
+      "frame": 10,
+      "width": 136,
+      "height": 88,
+      "type": 1,
+      "flag": 0,
+      "file": "overlay_004_frame010.png"
+    },
+    {
+      "index": 4,
+      "frame": 11,
+      "width": 136,
+      "height": 88,
+      "type": 1,
+      "flag": 0,
+      "file": "overlay_004_frame011.png"
+    },
+    {
+      "index": 5,
+      "frame": 0,
+      "width": 88,
+      "height": 40,
+      "type": 1,
+      "flag": 0,
+      "file": "overlay_005.png"
+    },
+    {
+      "index": 6,
+      "frame": 0,
+      "width": 152,
+      "height": 107,
+      "type": 1,
+      "flag": 0,
+      "file": "overlay_006_frame000.png"
+    },
+    {
+      "index": 6,
+      "frame": 1,
+      "width": 152,
+      "height": 107,
+      "type": 1,
+      "flag": 0,
+      "file": "overlay_006_frame001.png"
+    },
+    {
+      "index": 6,
+      "frame": 2,
+      "width": 152,
+      "height": 107,
+      "type": 1,
+      "flag": 0,
+      "file": "overlay_006_frame002.png"
+    },
+    {
+      "index": 6,
+      "frame": 3,
+      "width": 152,
+      "height": 107,
+      "type": 1,
+      "flag": 0,
+      "file": "overlay_006_frame003.png"
+    },
+    {
+      "index": 6,
+      "frame": 4,
+      "width": 152,
+      "height": 107,
+      "type": 1,
+      "flag": 0,
+      "file": "overlay_006_frame004.png"
+    },
+    {
+      "index": 6,
+      "frame": 5,
+      "width": 152,
+      "height": 107,
+      "type": 1,
+      "flag": 0,
+      "file": "overlay_006_frame005.png"
+    },
+    {
+      "index": 6,
+      "frame": 6,
+      "width": 152,
+      "height": 107,
+      "type": 1,
+      "flag": 0,
+      "file": "overlay_006_frame006.png"
+    },
+    {
+      "index": 6,
+      "frame": 7,
+      "width": 152,
+      "height": 107,
+      "type": 1,
+      "flag": 0,
+      "file": "overlay_006_frame007.png"
+    },
+    {
+      "index": 6,
+      "frame": 8,
+      "width": 152,
+      "height": 107,
+      "type": 1,
+      "flag": 0,
+      "file": "overlay_006_frame008.png"
+    },
+    {
+      "index": 6,
+      "frame": 9,
+      "width": 152,
+      "height": 107,
+      "type": 1,
+      "flag": 0,
+      "file": "overlay_006_frame009.png"
+    },
+    {
+      "index": 6,
+      "frame": 10,
+      "width": 152,
+      "height": 107,
+      "type": 1,
+      "flag": 0,
+      "file": "overlay_006_frame010.png"
+    },
+    {
+      "index": 6,
+      "frame": 11,
+      "width": 152,
+      "height": 107,
+      "type": 1,
+      "flag": 0,
+      "file": "overlay_006_frame011.png"
+    },
+    {
+      "index": 7,
+      "frame": 0,
+      "width": 84,
+      "height": 33,
+      "type": 1,
+      "flag": 0,
+      "file": "overlay_007.png"
+    },
+    {
+      "index": 8,
+      "frame": 0,
+      "width": 152,
+      "height": 100,
+      "type": 1,
+      "flag": 0,
+      "file": "overlay_008_frame000.png"
+    },
+    {
+      "index": 8,
+      "frame": 1,
+      "width": 152,
+      "height": 100,
+      "type": 1,
+      "flag": 0,
+      "file": "overlay_008_frame001.png"
+    },
+    {
+      "index": 8,
+      "frame": 2,
+      "width": 152,
+      "height": 100,
+      "type": 1,
+      "flag": 0,
+      "file": "overlay_008_frame002.png"
+    },
+    {
+      "index": 8,
+      "frame": 3,
+      "width": 152,
+      "height": 100,
+      "type": 1,
+      "flag": 0,
+      "file": "overlay_008_frame003.png"
+    },
+    {
+      "index": 8,
+      "frame": 4,
+      "width": 152,
+      "height": 100,
+      "type": 1,
+      "flag": 0,
+      "file": "overlay_008_frame004.png"
+    },
+    {
+      "index": 8,
+      "frame": 5,
+      "width": 152,
+      "height": 100,
+      "type": 1,
+      "flag": 0,
+      "file": "overlay_008_frame005.png"
+    },
+    {
+      "index": 8,
+      "frame": 6,
+      "width": 152,
+      "height": 100,
+      "type": 1,
+      "flag": 0,
+      "file": "overlay_008_frame006.png"
+    },
+    {
+      "index": 8,
+      "frame": 7,
+      "width": 152,
+      "height": 100,
+      "type": 1,
+      "flag": 0,
+      "file": "overlay_008_frame007.png"
+    },
+    {
+      "index": 8,
+      "frame": 8,
+      "width": 152,
+      "height": 100,
+      "type": 1,
+      "flag": 0,
+      "file": "overlay_008_frame008.png"
+    },
+    {
+      "index": 8,
+      "frame": 9,
+      "width": 152,
+      "height": 100,
+      "type": 1,
+      "flag": 0,
+      "file": "overlay_008_frame009.png"
+    },
+    {
+      "index": 8,
+      "frame": 10,
+      "width": 152,
+      "height": 100,
+      "type": 1,
+      "flag": 0,
+      "file": "overlay_008_frame010.png"
+    },
+    {
+      "index": 8,
+      "frame": 11,
+      "width": 152,
+      "height": 100,
+      "type": 1,
+      "flag": 0,
+      "file": "overlay_008_frame011.png"
+    },
+    {
+      "index": 9,
+      "frame": 0,
+      "width": 76,
+      "height": 40,
+      "type": 1,
+      "flag": 0,
+      "file": "overlay_009.png"
+    },
+    {
+      "index": 10,
+      "frame": 0,
+      "width": 140,
+      "height": 108,
+      "type": 1,
+      "flag": 0,
+      "file": "overlay_010_frame000.png"
+    },
+    {
+      "index": 10,
+      "frame": 1,
+      "width": 140,
+      "height": 108,
+      "type": 1,
+      "flag": 0,
+      "file": "overlay_010_frame001.png"
+    },
+    {
+      "index": 10,
+      "frame": 2,
+      "width": 140,
+      "height": 108,
+      "type": 1,
+      "flag": 0,
+      "file": "overlay_010_frame002.png"
+    },
+    {
+      "index": 10,
+      "frame": 3,
+      "width": 140,
+      "height": 108,
+      "type": 1,
+      "flag": 0,
+      "file": "overlay_010_frame003.png"
+    },
+    {
+      "index": 10,
+      "frame": 4,
+      "width": 140,
+      "height": 108,
+      "type": 1,
+      "flag": 0,
+      "file": "overlay_010_frame004.png"
+    },
+    {
+      "index": 10,
+      "frame": 5,
+      "width": 140,
+      "height": 108,
+      "type": 1,
+      "flag": 0,
+      "file": "overlay_010_frame005.png"
+    },
+    {
+      "index": 10,
+      "frame": 6,
+      "width": 140,
+      "height": 108,
+      "type": 1,
+      "flag": 0,
+      "file": "overlay_010_frame006.png"
+    },
+    {
+      "index": 10,
+      "frame": 7,
+      "width": 140,
+      "height": 108,
+      "type": 1,
+      "flag": 0,
+      "file": "overlay_010_frame007.png"
+    },
+    {
+      "index": 10,
+      "frame": 8,
+      "width": 140,
+      "height": 108,
+      "type": 1,
+      "flag": 0,
+      "file": "overlay_010_frame008.png"
+    },
+    {
+      "index": 10,
+      "frame": 9,
+      "width": 140,
+      "height": 108,
+      "type": 1,
+      "flag": 0,
+      "file": "overlay_010_frame009.png"
+    },
+    {
+      "index": 10,
+      "frame": 10,
+      "width": 140,
+      "height": 108,
+      "type": 1,
+      "flag": 0,
+      "file": "overlay_010_frame010.png"
+    },
+    {
+      "index": 10,
+      "frame": 11,
+      "width": 140,
+      "height": 108,
+      "type": 1,
+      "flag": 0,
+      "file": "overlay_010_frame011.png"
+    },
+    {
+      "index": 11,
+      "frame": 0,
+      "width": 76,
+      "height": 49,
+      "type": 1,
+      "flag": 0,
+      "file": "overlay_011.png"
+    },
+    {
+      "index": 12,
+      "frame": 0,
+      "width": 320,
+      "height": 134,
+      "type": 1,
+      "flag": 0,
+      "file": "overlay_012_frame000.png"
+    },
+    {
+      "index": 12,
+      "frame": 1,
+      "width": 320,
+      "height": 134,
+      "type": 1,
+      "flag": 0,
+      "file": "overlay_012_frame001.png"
+    },
+    {
+      "index": 12,
+      "frame": 2,
+      "width": 320,
+      "height": 134,
+      "type": 1,
+      "flag": 0,
+      "file": "overlay_012_frame002.png"
+    },
+    {
+      "index": 12,
+      "frame": 3,
+      "width": 320,
+      "height": 134,
+      "type": 1,
+      "flag": 0,
+      "file": "overlay_012_frame003.png"
+    },
+    {
+      "index": 12,
+      "frame": 4,
+      "width": 320,
+      "height": 134,
+      "type": 1,
+      "flag": 0,
+      "file": "overlay_012_frame004.png"
+    },
+    {
+      "index": 12,
+      "frame": 5,
+      "width": 320,
+      "height": 134,
+      "type": 1,
+      "flag": 0,
+      "file": "overlay_012_frame005.png"
+    },
+    {
+      "index": 12,
+      "frame": 6,
+      "width": 320,
+      "height": 134,
+      "type": 1,
+      "flag": 0,
+      "file": "overlay_012_frame006.png"
+    },
+    {
+      "index": 12,
+      "frame": 7,
+      "width": 320,
+      "height": 134,
+      "type": 1,
+      "flag": 0,
+      "file": "overlay_012_frame007.png"
+    },
+    {
+      "index": 12,
+      "frame": 8,
+      "width": 320,
+      "height": 134,
+      "type": 1,
+      "flag": 0,
+      "file": "overlay_012_frame008.png"
+    },
+    {
+      "index": 12,
+      "frame": 9,
+      "width": 320,
+      "height": 134,
+      "type": 1,
+      "flag": 0,
+      "file": "overlay_012_frame009.png"
+    },
+    {
+      "index": 12,
+      "frame": 10,
+      "width": 320,
+      "height": 134,
+      "type": 1,
+      "flag": 0,
+      "file": "overlay_012_frame010.png"
+    },
+    {
+      "index": 12,
+      "frame": 11,
+      "width": 320,
+      "height": 134,
+      "type": 1,
+      "flag": 0,
+      "file": "overlay_012_frame011.png"
+    },
+    {
+      "index": 12,
+      "frame": 12,
+      "width": 320,
+      "height": 134,
+      "type": 1,
+      "flag": 0,
+      "file": "overlay_012_frame012.png"
+    },
+    {
+      "index": 12,
+      "frame": 13,
+      "width": 320,
+      "height": 134,
+      "type": 1,
+      "flag": 0,
+      "file": "overlay_012_frame013.png"
+    },
+    {
+      "index": 12,
+      "frame": 14,
+      "width": 320,
+      "height": 134,
+      "type": 1,
+      "flag": 0,
+      "file": "overlay_012_frame014.png"
+    },
+    {
+      "index": 12,
+      "frame": 15,
+      "width": 320,
+      "height": 134,
+      "type": 1,
+      "flag": 0,
+      "file": "overlay_012_frame015.png"
+    },
+    {
+      "index": 12,
+      "frame": 16,
+      "width": 320,
+      "height": 134,
+      "type": 1,
+      "flag": 0,
+      "file": "overlay_012_frame016.png"
+    },
+    {
+      "index": 12,
+      "frame": 17,
+      "width": 320,
+      "height": 134,
+      "type": 1,
+      "flag": 0,
+      "file": "overlay_012_frame017.png"
+    },
+    {
+      "index": 12,
+      "frame": 18,
+      "width": 320,
+      "height": 134,
+      "type": 1,
+      "flag": 0,
+      "file": "overlay_012_frame018.png"
+    },
+    {
+      "index": 12,
+      "frame": 19,
+      "width": 320,
+      "height": 134,
+      "type": 1,
+      "flag": 0,
+      "file": "overlay_012_frame019.png"
+    },
+    {
+      "index": 12,
+      "frame": 20,
+      "width": 320,
+      "height": 134,
+      "type": 1,
+      "flag": 0,
+      "file": "overlay_012_frame020.png"
+    },
+    {
+      "index": 12,
+      "frame": 21,
+      "width": 320,
+      "height": 134,
+      "type": 1,
+      "flag": 0,
+      "file": "overlay_012_frame021.png"
+    },
+    {
+      "index": 12,
+      "frame": 22,
+      "width": 320,
+      "height": 134,
+      "type": 1,
+      "flag": 0,
+      "file": "overlay_012_frame022.png"
+    },
+    {
+      "index": 12,
+      "frame": 23,
+      "width": 320,
+      "height": 134,
+      "type": 1,
+      "flag": 0,
+      "file": "overlay_012_frame023.png"
+    },
+    {
+      "index": 13,
+      "frame": 0,
+      "width": 136,
+      "height": 51,
+      "type": 1,
+      "flag": 0,
+      "file": "overlay_013.png"
+    },
+    {
+      "index": 14,
+      "frame": 0,
+      "width": 260,
+      "height": 95,
+      "type": 1,
+      "flag": 0,
+      "file": "overlay_014_frame000.png"
+    },
+    {
+      "index": 14,
+      "frame": 1,
+      "width": 260,
+      "height": 95,
+      "type": 1,
+      "flag": 0,
+      "file": "overlay_014_frame001.png"
+    },
+    {
+      "index": 14,
+      "frame": 2,
+      "width": 260,
+      "height": 95,
+      "type": 1,
+      "flag": 0,
+      "file": "overlay_014_frame002.png"
+    },
+    {
+      "index": 14,
+      "frame": 3,
+      "width": 260,
+      "height": 95,
+      "type": 1,
+      "flag": 0,
+      "file": "overlay_014_frame003.png"
+    },
+    {
+      "index": 14,
+      "frame": 4,
+      "width": 260,
+      "height": 95,
+      "type": 1,
+      "flag": 0,
+      "file": "overlay_014_frame004.png"
+    },
+    {
+      "index": 14,
+      "frame": 5,
+      "width": 260,
+      "height": 95,
+      "type": 1,
+      "flag": 0,
+      "file": "overlay_014_frame005.png"
+    },
+    {
+      "index": 14,
+      "frame": 6,
+      "width": 260,
+      "height": 95,
+      "type": 1,
+      "flag": 0,
+      "file": "overlay_014_frame006.png"
+    },
+    {
+      "index": 14,
+      "frame": 7,
+      "width": 260,
+      "height": 95,
+      "type": 1,
+      "flag": 0,
+      "file": "overlay_014_frame007.png"
+    },
+    {
+      "index": 14,
+      "frame": 8,
+      "width": 260,
+      "height": 95,
+      "type": 1,
+      "flag": 0,
+      "file": "overlay_014_frame008.png"
+    },
+    {
+      "index": 14,
+      "frame": 9,
+      "width": 260,
+      "height": 95,
+      "type": 1,
+      "flag": 0,
+      "file": "overlay_014_frame009.png"
+    },
+    {
+      "index": 14,
+      "frame": 10,
+      "width": 260,
+      "height": 95,
+      "type": 1,
+      "flag": 0,
+      "file": "overlay_014_frame010.png"
+    },
+    {
+      "index": 14,
+      "frame": 11,
+      "width": 260,
+      "height": 95,
+      "type": 1,
+      "flag": 0,
+      "file": "overlay_014_frame011.png"
+    },
+    {
+      "index": 15,
+      "frame": 0,
+      "width": 172,
+      "height": 115,
+      "type": 1,
+      "flag": 0,
+      "file": "overlay_015.png"
+    },
+    {
+      "index": 16,
+      "frame": 0,
+      "width": 184,
+      "height": 167,
+      "type": 1,
+      "flag": 0,
+      "file": "overlay_016.png"
+    },
+    {
+      "index": 17,
+      "frame": 0,
+      "width": 168,
+      "height": 93,
+      "type": 1,
+      "flag": 0,
+      "file": "overlay_017.png"
+    },
+    {
+      "index": 18,
+      "frame": 0,
+      "width": 44,
+      "height": 11,
+      "type": 0,
+      "flag": 0,
+      "file": "overlay_018.png"
+    },
+    {
+      "index": 19,
+      "frame": 0,
+      "width": 52,
+      "height": 14,
+      "type": 0,
+      "flag": 0,
+      "file": "overlay_019.png"
+    },
+    {
+      "index": 20,
+      "frame": 0,
+      "width": 44,
+      "height": 14,
+      "type": 0,
+      "flag": 0,
+      "file": "overlay_020.png"
+    },
+    {
+      "index": 21,
+      "frame": 0,
+      "width": 52,
+      "height": 22,
+      "type": 0,
+      "flag": 0,
+      "file": "overlay_021.png"
+    },
+    {
+      "index": 22,
+      "frame": 0,
+      "width": 48,
+      "height": 19,
+      "type": 0,
+      "flag": 0,
+      "file": "overlay_022.png"
+    },
+    {
+      "index": 23,
+      "frame": 0,
+      "width": 48,
+      "height": 16,
+      "type": 0,
+      "flag": 0,
+      "file": "overlay_023.png"
+    },
+    {
+      "index": 24,
+      "frame": 0,
+      "width": 48,
+      "height": 23,
+      "type": 0,
+      "flag": 0,
+      "file": "overlay_024.png"
+    },
+    {
+      "index": 25,
+      "frame": 0,
+      "width": 44,
+      "height": 23,
+      "type": 0,
+      "flag": 0,
+      "file": "overlay_025.png"
+    },
+    {
+      "index": 26,
+      "frame": 0,
+      "width": 76,
+      "height": 75,
+      "type": 0,
+      "flag": 0,
+      "file": "overlay_026.png"
+    },
+    {
+      "index": 27,
+      "frame": 0,
+      "width": 60,
+      "height": 76,
+      "type": 0,
+      "flag": 0,
+      "file": "overlay_027.png"
+    },
+    {
+      "index": 28,
+      "frame": 0,
+      "width": 76,
+      "height": 65,
+      "type": 0,
+      "flag": 0,
+      "file": "overlay_028.png"
+    },
+    {
+      "index": 29,
+      "frame": 0,
+      "width": 80,
+      "height": 79,
+      "type": 0,
+      "flag": 0,
+      "file": "overlay_029.png"
+    },
+    {
+      "index": 30,
+      "frame": 0,
+      "width": 80,
+      "height": 62,
+      "type": 0,
+      "flag": 0,
+      "file": "overlay_030.png"
+    },
+    {
+      "index": 31,
+      "frame": 0,
+      "width": 72,
+      "height": 60,
+      "type": 0,
+      "flag": 0,
+      "file": "overlay_031.png"
+    },
+    {
+      "index": 32,
+      "frame": 0,
+      "width": 84,
+      "height": 69,
+      "type": 0,
+      "flag": 0,
+      "file": "overlay_032.png"
+    },
+    {
+      "index": 33,
+      "frame": 0,
+      "width": 80,
+      "height": 68,
+      "type": 0,
+      "flag": 0,
+      "file": "overlay_033.png"
+    },
+    {
+      "index": 34,
+      "frame": 0,
+      "width": 84,
+      "height": 76,
+      "type": 0,
+      "flag": 0,
+      "file": "overlay_034.png"
+    },
+    {
+      "index": 35,
+      "frame": 0,
+      "width": 80,
+      "height": 76,
+      "type": 0,
+      "flag": 0,
+      "file": "overlay_035.png"
+    },
+    {
+      "index": 36,
+      "frame": 0,
+      "width": 80,
+      "height": 72,
+      "type": 0,
+      "flag": 0,
+      "file": "overlay_036.png"
+    },
+    {
+      "index": 37,
+      "frame": 0,
+      "width": 68,
+      "height": 78,
+      "type": 0,
+      "flag": 0,
+      "file": "overlay_037.png"
+    },
+    {
+      "index": 38,
+      "frame": 0,
+      "width": 80,
+      "height": 48,
+      "type": 0,
+      "flag": 0,
+      "file": "overlay_038.png"
+    },
+    {
+      "index": 39,
+      "frame": 0,
+      "width": 84,
+      "height": 56,
+      "type": 0,
+      "flag": 0,
+      "file": "overlay_039.png"
+    },
+    {
+      "index": 40,
+      "frame": 0,
+      "width": 80,
+      "height": 33,
+      "type": 0,
+      "flag": 0,
+      "file": "overlay_040.png"
+    },
+    {
+      "index": 41,
+      "frame": 0,
+      "width": 84,
+      "height": 42,
+      "type": 0,
+      "flag": 0,
+      "file": "overlay_041.png"
+    },
+    {
+      "index": 42,
+      "frame": 0,
+      "width": 76,
+      "height": 28,
+      "type": 0,
+      "flag": 0,
+      "file": "overlay_042.png"
+    },
+    {
+      "index": 43,
+      "frame": 0,
+      "width": 76,
+      "height": 30,
+      "type": 0,
+      "flag": 0,
+      "file": "overlay_043.png"
+    },
+    {
+      "index": 44,
+      "frame": 0,
+      "width": 88,
+      "height": 27,
+      "type": 0,
+      "flag": 0,
+      "file": "overlay_044.png"
+    },
+    {
+      "index": 45,
+      "frame": 0,
+      "width": 80,
+      "height": 29,
+      "type": 0,
+      "flag": 0,
+      "file": "overlay_045.png"
+    },
+    {
+      "index": 46,
+      "frame": 0,
+      "width": 88,
+      "height": 41,
+      "type": 0,
+      "flag": 0,
+      "file": "overlay_046.png"
+    },
+    {
+      "index": 47,
+      "frame": 0,
+      "width": 84,
+      "height": 41,
+      "type": 0,
+      "flag": 0,
+      "file": "overlay_047.png"
+    },
+    {
+      "index": 48,
+      "frame": 0,
+      "width": 56,
+      "height": 58,
+      "type": 0,
+      "flag": 0,
+      "file": "overlay_048.png"
+    },
+    {
+      "index": 49,
+      "frame": 0,
+      "width": 52,
+      "height": 68,
+      "type": 0,
+      "flag": 0,
+      "file": "overlay_049.png"
+    },
+    {
+      "index": 50,
+      "frame": 0,
+      "width": 72,
+      "height": 54,
+      "type": 0,
+      "flag": 0,
+      "file": "overlay_050.png"
+    },
+    {
+      "index": 51,
+      "frame": 0,
+      "width": 72,
+      "height": 62,
+      "type": 0,
+      "flag": 0,
+      "file": "overlay_051.png"
+    },
+    {
+      "index": 52,
+      "frame": 0,
+      "width": 68,
+      "height": 43,
+      "type": 0,
+      "flag": 0,
+      "file": "overlay_052.png"
+    },
+    {
+      "index": 53,
+      "frame": 0,
+      "width": 68,
+      "height": 46,
+      "type": 0,
+      "flag": 0,
+      "file": "overlay_053.png"
+    },
+    {
+      "index": 54,
+      "frame": 0,
+      "width": 72,
+      "height": 41,
+      "type": 0,
+      "flag": 0,
+      "file": "overlay_054.png"
+    },
+    {
+      "index": 55,
+      "frame": 0,
+      "width": 64,
+      "height": 52,
+      "type": 0,
+      "flag": 0,
+      "file": "overlay_055.png"
+    },
+    {
+      "index": 56,
+      "frame": 0,
+      "width": 92,
+      "height": 31,
+      "type": 0,
+      "flag": 0,
+      "file": "overlay_056.png"
+    },
+    {
+      "index": 57,
+      "frame": 0,
+      "width": 80,
+      "height": 40,
+      "type": 0,
+      "flag": 0,
+      "file": "overlay_057.png"
+    },
+    {
+      "index": 58,
+      "frame": 0,
+      "width": 68,
+      "height": 48,
+      "type": 0,
+      "flag": 0,
+      "file": "overlay_058.png"
+    },
+    {
+      "index": 59,
+      "frame": 0,
+      "width": 72,
+      "height": 35,
+      "type": 0,
+      "flag": 0,
+      "file": "overlay_059.png"
+    },
+    {
+      "index": 60,
+      "frame": 0,
+      "width": 68,
+      "height": 44,
+      "type": 0,
+      "flag": 0,
+      "file": "overlay_060.png"
+    },
+    {
+      "index": 61,
+      "frame": 0,
+      "width": 68,
+      "height": 44,
+      "type": 0,
+      "flag": 0,
+      "file": "overlay_061.png"
+    },
+    {
+      "index": 62,
+      "frame": 0,
+      "width": 76,
+      "height": 44,
+      "type": 0,
+      "flag": 0,
+      "file": "overlay_062.png"
+    },
+    {
+      "index": 63,
+      "frame": 0,
+      "width": 72,
+      "height": 44,
+      "type": 0,
+      "flag": 0,
+      "file": "overlay_063.png"
+    },
+    {
+      "index": 64,
+      "frame": 0,
+      "width": 76,
+      "height": 36,
+      "type": 0,
+      "flag": 0,
+      "file": "overlay_064.png"
+    },
+    {
+      "index": 65,
+      "frame": 0,
+      "width": 72,
+      "height": 36,
+      "type": 0,
+      "flag": 0,
+      "file": "overlay_065.png"
+    },
+    {
+      "index": 66,
+      "frame": 0,
+      "width": 88,
+      "height": 36,
+      "type": 0,
+      "flag": 0,
+      "file": "overlay_066.png"
+    },
+    {
+      "index": 67,
+      "frame": 0,
+      "width": 76,
+      "height": 36,
+      "type": 0,
+      "flag": 0,
+      "file": "overlay_067.png"
+    },
+    {
+      "index": 68,
+      "frame": 0,
+      "width": 80,
+      "height": 36,
+      "type": 0,
+      "flag": 0,
+      "file": "overlay_068.png"
+    },
+    {
+      "index": 69,
+      "frame": 0,
+      "width": 80,
+      "height": 36,
+      "type": 0,
+      "flag": 0,
+      "file": "overlay_069.png"
+    },
+    {
+      "index": 70,
+      "frame": 0,
+      "width": 76,
+      "height": 75,
+      "type": 0,
+      "flag": 0,
+      "file": "overlay_070.png"
+    },
+    {
+      "index": 71,
+      "frame": 0,
+      "width": 60,
+      "height": 76,
+      "type": 0,
+      "flag": 0,
+      "file": "overlay_071.png"
+    },
+    {
+      "index": 72,
+      "frame": 0,
+      "width": 76,
+      "height": 65,
+      "type": 0,
+      "flag": 0,
+      "file": "overlay_072.png"
+    },
+    {
+      "index": 73,
+      "frame": 0,
+      "width": 80,
+      "height": 79,
+      "type": 0,
+      "flag": 0,
+      "file": "overlay_073.png"
+    },
+    {
+      "index": 74,
+      "frame": 0,
+      "width": 80,
+      "height": 62,
+      "type": 0,
+      "flag": 0,
+      "file": "overlay_074.png"
+    },
+    {
+      "index": 75,
+      "frame": 0,
+      "width": 72,
+      "height": 60,
+      "type": 0,
+      "flag": 0,
+      "file": "overlay_075.png"
+    },
+    {
+      "index": 76,
+      "frame": 0,
+      "width": 84,
+      "height": 69,
+      "type": 0,
+      "flag": 0,
+      "file": "overlay_076.png"
+    },
+    {
+      "index": 77,
+      "frame": 0,
+      "width": 80,
+      "height": 68,
+      "type": 0,
+      "flag": 0,
+      "file": "overlay_077.png"
+    },
+    {
+      "index": 78,
+      "frame": 0,
+      "width": 84,
+      "height": 76,
+      "type": 0,
+      "flag": 0,
+      "file": "overlay_078.png"
+    },
+    {
+      "index": 79,
+      "frame": 0,
+      "width": 80,
+      "height": 76,
+      "type": 0,
+      "flag": 0,
+      "file": "overlay_079.png"
+    },
+    {
+      "index": 80,
+      "frame": 0,
+      "width": 80,
+      "height": 72,
+      "type": 0,
+      "flag": 0,
+      "file": "overlay_080.png"
+    },
+    {
+      "index": 81,
+      "frame": 0,
+      "width": 68,
+      "height": 78,
+      "type": 0,
+      "flag": 0,
+      "file": "overlay_081.png"
+    },
+    {
+      "index": 82,
+      "frame": 0,
+      "width": 80,
+      "height": 48,
+      "type": 0,
+      "flag": 0,
+      "file": "overlay_082.png"
+    },
+    {
+      "index": 83,
+      "frame": 0,
+      "width": 84,
+      "height": 56,
+      "type": 0,
+      "flag": 0,
+      "file": "overlay_083.png"
+    },
+    {
+      "index": 84,
+      "frame": 0,
+      "width": 80,
+      "height": 33,
+      "type": 0,
+      "flag": 0,
+      "file": "overlay_084.png"
+    },
+    {
+      "index": 85,
+      "frame": 0,
+      "width": 84,
+      "height": 42,
+      "type": 0,
+      "flag": 0,
+      "file": "overlay_085.png"
+    },
+    {
+      "index": 86,
+      "frame": 0,
+      "width": 76,
+      "height": 28,
+      "type": 0,
+      "flag": 0,
+      "file": "overlay_086.png"
+    },
+    {
+      "index": 87,
+      "frame": 0,
+      "width": 76,
+      "height": 30,
+      "type": 0,
+      "flag": 0,
+      "file": "overlay_087.png"
+    },
+    {
+      "index": 88,
+      "frame": 0,
+      "width": 88,
+      "height": 27,
+      "type": 0,
+      "flag": 0,
+      "file": "overlay_088.png"
+    },
+    {
+      "index": 89,
+      "frame": 0,
+      "width": 80,
+      "height": 29,
+      "type": 0,
+      "flag": 0,
+      "file": "overlay_089.png"
+    },
+    {
+      "index": 90,
+      "frame": 0,
+      "width": 88,
+      "height": 41,
+      "type": 0,
+      "flag": 0,
+      "file": "overlay_090.png"
+    },
+    {
+      "index": 91,
+      "frame": 0,
+      "width": 84,
+      "height": 41,
+      "type": 0,
+      "flag": 0,
+      "file": "overlay_091.png"
+    },
+    {
+      "index": 92,
+      "frame": 0,
+      "width": 56,
+      "height": 58,
+      "type": 0,
+      "flag": 0,
+      "file": "overlay_092.png"
+    },
+    {
+      "index": 93,
+      "frame": 0,
+      "width": 52,
+      "height": 68,
+      "type": 0,
+      "flag": 0,
+      "file": "overlay_093.png"
+    },
+    {
+      "index": 94,
+      "frame": 0,
+      "width": 72,
+      "height": 54,
+      "type": 0,
+      "flag": 0,
+      "file": "overlay_094.png"
+    },
+    {
+      "index": 95,
+      "frame": 0,
+      "width": 72,
+      "height": 62,
+      "type": 0,
+      "flag": 0,
+      "file": "overlay_095.png"
+    },
+    {
+      "index": 96,
+      "frame": 0,
+      "width": 68,
+      "height": 43,
+      "type": 0,
+      "flag": 0,
+      "file": "overlay_096.png"
+    },
+    {
+      "index": 97,
+      "frame": 0,
+      "width": 68,
+      "height": 46,
+      "type": 0,
+      "flag": 0,
+      "file": "overlay_097.png"
+    },
+    {
+      "index": 98,
+      "frame": 0,
+      "width": 72,
+      "height": 41,
+      "type": 0,
+      "flag": 0,
+      "file": "overlay_098.png"
+    },
+    {
+      "index": 99,
+      "frame": 0,
+      "width": 64,
+      "height": 52,
+      "type": 0,
+      "flag": 0,
+      "file": "overlay_099.png"
+    },
+    {
+      "index": 100,
+      "frame": 0,
+      "width": 92,
+      "height": 31,
+      "type": 0,
+      "flag": 0,
+      "file": "overlay_100.png"
+    },
+    {
+      "index": 101,
+      "frame": 0,
+      "width": 80,
+      "height": 40,
+      "type": 0,
+      "flag": 0,
+      "file": "overlay_101.png"
+    },
+    {
+      "index": 102,
+      "frame": 0,
+      "width": 68,
+      "height": 48,
+      "type": 0,
+      "flag": 0,
+      "file": "overlay_102.png"
+    },
+    {
+      "index": 103,
+      "frame": 0,
+      "width": 72,
+      "height": 35,
+      "type": 0,
+      "flag": 0,
+      "file": "overlay_103.png"
+    },
+    {
+      "index": 104,
+      "frame": 0,
+      "width": 68,
+      "height": 44,
+      "type": 0,
+      "flag": 0,
+      "file": "overlay_104.png"
+    },
+    {
+      "index": 105,
+      "frame": 0,
+      "width": 68,
+      "height": 44,
+      "type": 0,
+      "flag": 0,
+      "file": "overlay_105.png"
+    },
+    {
+      "index": 106,
+      "frame": 0,
+      "width": 76,
+      "height": 44,
+      "type": 0,
+      "flag": 0,
+      "file": "overlay_106.png"
+    },
+    {
+      "index": 107,
+      "frame": 0,
+      "width": 72,
+      "height": 44,
+      "type": 0,
+      "flag": 0,
+      "file": "overlay_107.png"
+    },
+    {
+      "index": 108,
+      "frame": 0,
+      "width": 76,
+      "height": 36,
+      "type": 0,
+      "flag": 0,
+      "file": "overlay_108.png"
+    },
+    {
+      "index": 109,
+      "frame": 0,
+      "width": 72,
+      "height": 36,
+      "type": 0,
+      "flag": 0,
+      "file": "overlay_109.png"
+    },
+    {
+      "index": 110,
+      "frame": 0,
+      "width": 88,
+      "height": 36,
+      "type": 0,
+      "flag": 0,
+      "file": "overlay_110.png"
+    },
+    {
+      "index": 111,
+      "frame": 0,
+      "width": 76,
+      "height": 36,
+      "type": 0,
+      "flag": 0,
+      "file": "overlay_111.png"
+    },
+    {
+      "index": 112,
+      "frame": 0,
+      "width": 80,
+      "height": 36,
+      "type": 0,
+      "flag": 0,
+      "file": "overlay_112.png"
+    },
+    {
+      "index": 113,
+      "frame": 0,
+      "width": 80,
+      "height": 36,
+      "type": 0,
+      "flag": 0,
+      "file": "overlay_113.png"
+    },
+    {
+      "index": 114,
+      "frame": 0,
+      "width": 76,
+      "height": 75,
+      "type": 0,
+      "flag": 0,
+      "file": "overlay_114.png"
+    },
+    {
+      "index": 115,
+      "frame": 0,
+      "width": 60,
+      "height": 76,
+      "type": 0,
+      "flag": 0,
+      "file": "overlay_115.png"
+    },
+    {
+      "index": 116,
+      "frame": 0,
+      "width": 76,
+      "height": 65,
+      "type": 0,
+      "flag": 0,
+      "file": "overlay_116.png"
+    },
+    {
+      "index": 117,
+      "frame": 0,
+      "width": 80,
+      "height": 79,
+      "type": 0,
+      "flag": 0,
+      "file": "overlay_117.png"
+    },
+    {
+      "index": 118,
+      "frame": 0,
+      "width": 80,
+      "height": 62,
+      "type": 0,
+      "flag": 0,
+      "file": "overlay_118.png"
+    },
+    {
+      "index": 119,
+      "frame": 0,
+      "width": 72,
+      "height": 60,
+      "type": 0,
+      "flag": 0,
+      "file": "overlay_119.png"
+    },
+    {
+      "index": 120,
+      "frame": 0,
+      "width": 84,
+      "height": 69,
+      "type": 0,
+      "flag": 0,
+      "file": "overlay_120.png"
+    },
+    {
+      "index": 121,
+      "frame": 0,
+      "width": 80,
+      "height": 68,
+      "type": 0,
+      "flag": 0,
+      "file": "overlay_121.png"
+    },
+    {
+      "index": 122,
+      "frame": 0,
+      "width": 84,
+      "height": 76,
+      "type": 0,
+      "flag": 0,
+      "file": "overlay_122.png"
+    },
+    {
+      "index": 123,
+      "frame": 0,
+      "width": 80,
+      "height": 76,
+      "type": 0,
+      "flag": 0,
+      "file": "overlay_123.png"
+    },
+    {
+      "index": 124,
+      "frame": 0,
+      "width": 80,
+      "height": 72,
+      "type": 0,
+      "flag": 0,
+      "file": "overlay_124.png"
+    },
+    {
+      "index": 125,
+      "frame": 0,
+      "width": 68,
+      "height": 78,
+      "type": 0,
+      "flag": 0,
+      "file": "overlay_125.png"
+    },
+    {
+      "index": 126,
+      "frame": 0,
+      "width": 80,
+      "height": 48,
+      "type": 0,
+      "flag": 0,
+      "file": "overlay_126.png"
+    },
+    {
+      "index": 127,
+      "frame": 0,
+      "width": 84,
+      "height": 56,
+      "type": 0,
+      "flag": 0,
+      "file": "overlay_127.png"
+    },
+    {
+      "index": 128,
+      "frame": 0,
+      "width": 80,
+      "height": 33,
+      "type": 0,
+      "flag": 0,
+      "file": "overlay_128.png"
+    },
+    {
+      "index": 129,
+      "frame": 0,
+      "width": 84,
+      "height": 42,
+      "type": 0,
+      "flag": 0,
+      "file": "overlay_129.png"
+    },
+    {
+      "index": 130,
+      "frame": 0,
+      "width": 76,
+      "height": 28,
+      "type": 0,
+      "flag": 0,
+      "file": "overlay_130.png"
+    },
+    {
+      "index": 131,
+      "frame": 0,
+      "width": 76,
+      "height": 30,
+      "type": 0,
+      "flag": 0,
+      "file": "overlay_131.png"
+    },
+    {
+      "index": 132,
+      "frame": 0,
+      "width": 88,
+      "height": 27,
+      "type": 0,
+      "flag": 0,
+      "file": "overlay_132.png"
+    },
+    {
+      "index": 133,
+      "frame": 0,
+      "width": 80,
+      "height": 29,
+      "type": 0,
+      "flag": 0,
+      "file": "overlay_133.png"
+    },
+    {
+      "index": 134,
+      "frame": 0,
+      "width": 88,
+      "height": 41,
+      "type": 0,
+      "flag": 0,
+      "file": "overlay_134.png"
+    },
+    {
+      "index": 135,
+      "frame": 0,
+      "width": 84,
+      "height": 41,
+      "type": 0,
+      "flag": 0,
+      "file": "overlay_135.png"
+    },
+    {
+      "index": 136,
+      "frame": 0,
+      "width": 56,
+      "height": 58,
+      "type": 0,
+      "flag": 0,
+      "file": "overlay_136.png"
+    },
+    {
+      "index": 137,
+      "frame": 0,
+      "width": 52,
+      "height": 68,
+      "type": 0,
+      "flag": 0,
+      "file": "overlay_137.png"
+    },
+    {
+      "index": 138,
+      "frame": 0,
+      "width": 72,
+      "height": 54,
+      "type": 0,
+      "flag": 0,
+      "file": "overlay_138.png"
+    },
+    {
+      "index": 139,
+      "frame": 0,
+      "width": 72,
+      "height": 62,
+      "type": 0,
+      "flag": 0,
+      "file": "overlay_139.png"
+    },
+    {
+      "index": 140,
+      "frame": 0,
+      "width": 68,
+      "height": 43,
+      "type": 0,
+      "flag": 0,
+      "file": "overlay_140.png"
+    },
+    {
+      "index": 141,
+      "frame": 0,
+      "width": 68,
+      "height": 46,
+      "type": 0,
+      "flag": 0,
+      "file": "overlay_141.png"
+    },
+    {
+      "index": 142,
+      "frame": 0,
+      "width": 72,
+      "height": 41,
+      "type": 0,
+      "flag": 0,
+      "file": "overlay_142.png"
+    },
+    {
+      "index": 143,
+      "frame": 0,
+      "width": 64,
+      "height": 52,
+      "type": 0,
+      "flag": 0,
+      "file": "overlay_143.png"
+    },
+    {
+      "index": 144,
+      "frame": 0,
+      "width": 92,
+      "height": 31,
+      "type": 0,
+      "flag": 0,
+      "file": "overlay_144.png"
+    },
+    {
+      "index": 145,
+      "frame": 0,
+      "width": 80,
+      "height": 40,
+      "type": 0,
+      "flag": 0,
+      "file": "overlay_145.png"
+    },
+    {
+      "index": 146,
+      "frame": 0,
+      "width": 68,
+      "height": 48,
+      "type": 0,
+      "flag": 0,
+      "file": "overlay_146.png"
+    },
+    {
+      "index": 147,
+      "frame": 0,
+      "width": 72,
+      "height": 35,
+      "type": 0,
+      "flag": 0,
+      "file": "overlay_147.png"
+    },
+    {
+      "index": 148,
+      "frame": 0,
+      "width": 68,
+      "height": 44,
+      "type": 0,
+      "flag": 0,
+      "file": "overlay_148.png"
+    },
+    {
+      "index": 149,
+      "frame": 0,
+      "width": 68,
+      "height": 44,
+      "type": 0,
+      "flag": 0,
+      "file": "overlay_149.png"
+    },
+    {
+      "index": 150,
+      "frame": 0,
+      "width": 76,
+      "height": 44,
+      "type": 0,
+      "flag": 0,
+      "file": "overlay_150.png"
+    },
+    {
+      "index": 151,
+      "frame": 0,
+      "width": 72,
+      "height": 44,
+      "type": 0,
+      "flag": 0,
+      "file": "overlay_151.png"
+    },
+    {
+      "index": 152,
+      "frame": 0,
+      "width": 76,
+      "height": 36,
+      "type": 0,
+      "flag": 0,
+      "file": "overlay_152.png"
+    },
+    {
+      "index": 153,
+      "frame": 0,
+      "width": 72,
+      "height": 36,
+      "type": 0,
+      "flag": 0,
+      "file": "overlay_153.png"
+    },
+    {
+      "index": 154,
+      "frame": 0,
+      "width": 88,
+      "height": 36,
+      "type": 0,
+      "flag": 0,
+      "file": "overlay_154.png"
+    },
+    {
+      "index": 155,
+      "frame": 0,
+      "width": 76,
+      "height": 36,
+      "type": 0,
+      "flag": 0,
+      "file": "overlay_155.png"
+    },
+    {
+      "index": 156,
+      "frame": 0,
+      "width": 80,
+      "height": 36,
+      "type": 0,
+      "flag": 0,
+      "file": "overlay_156.png"
+    },
+    {
+      "index": 157,
+      "frame": 0,
+      "width": 80,
+      "height": 36,
+      "type": 0,
+      "flag": 0,
+      "file": "overlay_157.png"
+    },
+    {
+      "index": 158,
+      "frame": 0,
+      "width": 128,
+      "height": 108,
+      "type": 0,
+      "flag": 0,
+      "file": "overlay_158.png"
+    },
+    {
+      "index": 159,
+      "frame": 0,
+      "width": 108,
+      "height": 108,
+      "type": 0,
+      "flag": 0,
+      "file": "overlay_159.png"
+    },
+    {
+      "index": 160,
+      "frame": 0,
+      "width": 72,
+      "height": 68,
+      "type": 0,
+      "flag": 0,
+      "file": "overlay_160.png"
+    },
+    {
+      "index": 163,
+      "frame": 0,
+      "width": 100,
+      "height": 108,
+      "type": 0,
+      "flag": 0,
+      "file": "overlay_163.png"
+    },
+    {
+      "index": 164,
+      "frame": 0,
+      "width": 124,
+      "height": 105,
+      "type": 0,
+      "flag": 0,
+      "file": "overlay_164.png"
+    },
+    {
+      "index": 165,
+      "frame": 0,
+      "width": 88,
+      "height": 72,
+      "type": 0,
+      "flag": 0,
+      "file": "overlay_165.png"
+    },
+    {
+      "index": 168,
+      "frame": 0,
+      "width": 152,
+      "height": 120,
+      "type": 0,
+      "flag": 0,
+      "file": "overlay_168.png"
+    },
+    {
+      "index": 169,
+      "frame": 0,
+      "width": 180,
+      "height": 120,
+      "type": 0,
+      "flag": 0,
+      "file": "overlay_169.png"
+    },
+    {
+      "index": 170,
+      "frame": 0,
+      "width": 96,
+      "height": 73,
+      "type": 0,
+      "flag": 0,
+      "file": "overlay_170.png"
+    },
+    {
+      "index": 173,
+      "frame": 0,
+      "width": 104,
+      "height": 124,
+      "type": 0,
+      "flag": 0,
+      "file": "overlay_173.png"
+    },
+    {
+      "index": 174,
+      "frame": 0,
+      "width": 56,
+      "height": 76,
+      "type": 0,
+      "flag": 0,
+      "file": "overlay_174.png"
+    },
+    {
+      "index": 175,
+      "frame": 0,
+      "width": 100,
+      "height": 181,
+      "type": 1,
+      "flag": 0,
+      "file": "overlay_175.png"
+    },
+    {
+      "index": 176,
+      "frame": 0,
+      "width": 96,
+      "height": 102,
+      "type": 1,
+      "flag": 0,
+      "file": "overlay_176.png"
+    },
+    {
+      "index": 177,
+      "frame": 0,
+      "width": 80,
+      "height": 44,
+      "type": 1,
+      "flag": 0,
+      "file": "overlay_177.png"
+    },
+    {
+      "index": 178,
+      "frame": 0,
+      "width": 200,
+      "height": 121,
+      "type": 0,
+      "flag": 0,
+      "file": "overlay_178.png"
+    },
+    {
+      "index": 179,
+      "frame": 0,
+      "width": 120,
+      "height": 61,
+      "type": 2,
+      "flag": 0,
+      "file": "overlay_179.png"
+    },
+    {
+      "index": 180,
+      "frame": 0,
+      "width": 234,
+      "height": 145,
+      "type": 1,
+      "flag": 0,
+      "file": "overlay_180.png"
+    },
+    {
+      "index": 181,
+      "frame": 0,
+      "width": 94,
+      "height": 58,
+      "type": 2,
+      "flag": 0,
+      "file": "overlay_181.png"
+    },
+    {
+      "index": 185,
+      "frame": 0,
+      "width": 132,
+      "height": 130,
+      "type": 1,
+      "flag": 0,
+      "file": "overlay_185.png"
+    },
+    {
+      "index": 186,
+      "frame": 0,
+      "width": 128,
+      "height": 112,
+      "type": 2,
+      "flag": 0,
+      "file": "overlay_186.png"
+    },
+    {
+      "index": 188,
+      "frame": 0,
+      "width": 60,
+      "height": 111,
+      "type": 2,
+      "flag": 0,
+      "file": "overlay_188.png"
+    },
+    {
+      "index": 190,
+      "frame": 0,
+      "width": 40,
+      "height": 66,
+      "type": 2,
+      "flag": 0,
+      "file": "overlay_190.png"
+    },
+    {
+      "index": 192,
+      "frame": 0,
+      "width": 48,
+      "height": 113,
+      "type": 2,
+      "flag": 0,
+      "file": "overlay_192.png"
+    },
+    {
+      "index": 194,
+      "frame": 0,
+      "width": 56,
+      "height": 112,
+      "type": 2,
+      "flag": 0,
+      "file": "overlay_194.png"
+    },
+    {
+      "index": 199,
+      "frame": 0,
+      "width": 52,
+      "height": 48,
+      "type": 1,
+      "flag": 0,
+      "file": "overlay_199.png"
+    },
+    {
+      "index": 200,
+      "frame": 0,
+      "width": 44,
+      "height": 73,
+      "type": 1,
+      "flag": 0,
+      "file": "overlay_200.png"
+    },
+    {
+      "index": 201,
+      "frame": 0,
+      "width": 36,
+      "height": 38,
+      "type": 1,
+      "flag": 0,
+      "file": "overlay_201.png"
+    },
+    {
+      "index": 202,
+      "frame": 0,
+      "width": 48,
+      "height": 30,
+      "type": 1,
+      "flag": 0,
+      "file": "overlay_202.png"
+    },
+    {
+      "index": 203,
+      "frame": 0,
+      "width": 68,
+      "height": 43,
+      "type": 1,
+      "flag": 0,
+      "file": "overlay_203.png"
+    },
+    {
+      "index": 204,
+      "frame": 0,
+      "width": 80,
+      "height": 59,
+      "type": 1,
+      "flag": 0,
+      "file": "overlay_204.png"
+    },
+    {
+      "index": 205,
+      "frame": 0,
+      "width": 60,
+      "height": 52,
+      "type": 1,
+      "flag": 0,
+      "file": "overlay_205.png"
+    },
+    {
+      "index": 206,
+      "frame": 0,
+      "width": 60,
+      "height": 45,
+      "type": 1,
+      "flag": 0,
+      "file": "overlay_206.png"
+    },
+    {
+      "index": 232,
+      "frame": 0,
+      "width": 640,
+      "height": 480,
+      "type": 3,
+      "flag": 0,
+      "file": "overlay_232.png"
+    },
+    {
+      "index": 255,
+      "frame": 0,
+      "width": 28,
+      "height": 21,
+      "type": 2,
+      "flag": 0,
+      "file": "overlay_255.png"
+    },
+    {
+      "index": 256,
+      "frame": 0,
+      "width": 28,
+      "height": 21,
+      "type": 2,
+      "flag": 0,
+      "file": "overlay_256.png"
+    },
+    {
+      "index": 257,
+      "frame": 0,
+      "width": 44,
+      "height": 81,
+      "type": 2,
+      "flag": 0,
+      "file": "overlay_257.png"
+    },
+    {
+      "index": 258,
+      "frame": 0,
+      "width": 56,
+      "height": 74,
+      "type": 2,
+      "flag": 0,
+      "file": "overlay_258.png"
+    },
+    {
+      "index": 259,
+      "frame": 0,
+      "width": 56,
+      "height": 74,
+      "type": 2,
+      "flag": 0,
+      "file": "overlay_259.png"
+    },
+    {
+      "index": 260,
+      "frame": 0,
+      "width": 56,
+      "height": 74,
+      "type": 2,
+      "flag": 0,
+      "file": "overlay_260.png"
+    },
+    {
+      "index": 263,
+      "frame": 0,
+      "width": 56,
+      "height": 81,
+      "type": 1,
+      "flag": 0,
+      "file": "overlay_263.png"
+    },
+    {
+      "index": 265,
+      "frame": 0,
+      "width": 120,
+      "height": 229,
+      "type": 0,
+      "flag": 0,
+      "file": "overlay_265.png"
+    },
+    {
+      "index": 269,
+      "frame": 0,
+      "width": 20,
+      "height": 33,
+      "type": 2,
+      "flag": 0,
+      "file": "overlay_269.png"
+    },
+    {
+      "index": 272,
+      "frame": 0,
+      "width": 288,
+      "height": 194,
+      "type": 3,
+      "flag": 0,
+      "file": "overlay_272.png"
+    },
+    {
+      "index": 273,
+      "frame": 0,
+      "width": 88,
+      "height": 97,
+      "type": 3,
+      "flag": 0,
+      "file": "overlay_273.png"
+    },
+    {
+      "index": 274,
+      "frame": 0,
+      "width": 88,
+      "height": 97,
+      "type": 3,
+      "flag": 0,
+      "file": "overlay_274.png"
+    },
+    {
+      "index": 275,
+      "frame": 0,
+      "width": 72,
+      "height": 47,
+      "type": 3,
+      "flag": 0,
+      "file": "overlay_275.png"
+    },
+    {
+      "index": 276,
+      "frame": 0,
+      "width": 44,
+      "height": 67,
+      "type": 3,
+      "flag": 0,
+      "file": "overlay_276.png"
+    },
+    {
+      "index": 277,
+      "frame": 0,
+      "width": 72,
+      "height": 49,
+      "type": 3,
+      "flag": 0,
+      "file": "overlay_277.png"
+    },
+    {
+      "index": 278,
+      "frame": 0,
+      "width": 40,
+      "height": 78,
+      "type": 3,
+      "flag": 0,
+      "file": "overlay_278_frame000.png"
+    },
+    {
+      "index": 278,
+      "frame": 1,
+      "width": 40,
+      "height": 78,
+      "type": 3,
+      "flag": 0,
+      "file": "overlay_278_frame001.png"
+    },
+    {
+      "index": 279,
+      "frame": 0,
+      "width": 76,
+      "height": 72,
+      "type": 3,
+      "flag": 0,
+      "file": "overlay_279.png"
+    }
+  ]
+}
